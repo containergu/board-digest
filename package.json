@@ -1,0 +1,27 @@
+{
+  "name": "board-digest",
+  "version": "1.0.0",
+  "description": "MCP server for reading, summarizing, and comparing documents. Extract action items, track changes, analyze meeting minutes.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "board-digest": "./index.js"
+  },
+  "keywords": [
+    "mcp", "mcp-server", "model-context-protocol",
+    "document-analysis", "meeting-minutes", "board-meetings",
+    "document-summarizer", "claude", "ai-tools"
+  ],
+  "author": "containergu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/containergu/board-digest"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
